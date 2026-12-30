@@ -1,7 +1,6 @@
-# gSASRec 论文复现与单向/双向注意力扩展实验（代码）
+# gSASRec 论文复现与单向/双向注意力扩展实验（代码仓库）
 
-本目录包含本项目可复现的源代码、实验脚本与结果文件。最终报告位于上级目录的
-[`report/报告_final.pdf`](../report/报告_final.pdf)。
+本目录即代码仓库根目录，包含复现代码、实验脚本和结果文件。最终报告作为单独文件提交，不包含在本仓库中。
 
 ## 目录结构
 
@@ -16,10 +15,11 @@
   - `03_future_and_sampling/`：A 组未来窗口、A2/A3 负采样、C 组诊断
   - `04_ablation/`：ReChorus 中 k / t 消融
   - `05_rechorus_framework/`：ReChorus 复现与 GRU4Rec/NARM/Caser 对比
-  - `07_report_figures/`：报告图片生成脚本
+  - `06_steam_generalization/`：Steam 泛化实验
 - `docs/`：单向/双向注意力结论整理
-- `priority1_gSASRec_reproduction/`、`priority3_rechorus_comparison/`：交付物快照
-- `notebook/`：自包含复现 notebook（补充材料，最终数值以报告和本代码库结果文件为准）
+- `gSASRec_reproduction/`、`rechorus_comparison/`：论文复现与框架对比交付物快照
+- `notebook/`：自包含复现 notebook（补充材料，最终数值以结果文件为准）
+- `requirements.txt`：运行依赖
 
 ## 环境
 
@@ -32,7 +32,7 @@ pip install -r requirements.txt
 
 ## 数据与第三方仓库
 
-由于体积较大，本提交包未包含 `reference/` 下的第三方框架/数据集和 `data/` 原始数据。
+由于体积较大，本仓库未包含 `reference/` 下的第三方框架/数据集和 `data/` 原始数据。
 运行前需要准备：
 
 1. `reference/ReChorus/`：从 ReChorus 官方仓库获取，并准备
@@ -43,7 +43,7 @@ pip install -r requirements.txt
 2. `reference/gSASRec-pytorch/datasets/ml1m/`：gSASRec 官方预处理的 MovieLens-1M
    （包含 `train/input.txt`、`val/`、`test/`），供 `lib/night_lib.py` 使用。
 
-## 主要运行入口（项目根目录）
+## 主要运行入口（仓库根目录）
 
 ```bash
 # ReChorus 主复现：SASRec(BPR/BCE) vs gSASRec
@@ -74,10 +74,6 @@ python experiments/02_attention_direction/run_lookahead_fullbert_seed1.py
 
 # C1/C2 注意力诊断
 python experiments/03_future_and_sampling/run_c_fullbert.py
-
-# 重新生成报告图
-python experiments/07_report_figures/plot_existing.py
-python experiments/07_report_figures/plot_attention_final.py
 ```
 
 > ReChorus 相关脚本的 `main.py` 路径和数据集路径均按 `reference/ReChorus/` 组织；
@@ -87,7 +83,7 @@ python experiments/07_report_figures/plot_attention_final.py
 
 - ReChorus 主结果：`experiments/05_rechorus_framework/rechorus_results.md`
 - 框架内算法对比：`experiments/05_rechorus_framework/rechorus_extra_results.txt`
-- k / t 消融：`priority1_gSASRec_reproduction/ablation_results.json`、`experiments/07_report_figures/`
+- k / t 消融：`gSASRec_reproduction/ablation_results.json`
 - BERT4Rec：`experiments/02_attention_direction/bert4rec_full_results.json`
 - Lookahead：`experiments/02_attention_direction/lookahead_fullbert_results.json`、`lookahead_fullbert_results_seed1.json`
 - B4：`experiments/02_attention_direction/b4_fullbert_results.json`、`b4_fullbert_results_seed1.json`
@@ -97,7 +93,5 @@ python experiments/07_report_figures/plot_attention_final.py
 ## 实现说明
 
 BERT4Rec 按 gSASRec 官方 FullBERT 配置实现，A1、Lookahead、B4 与 C 组结果均基于该实现。
-单向/双向注意力结论见：
 
-- `docs/unidirectional_bidirectional_conclusion.md`
-- 最终报告 `../report/报告_final.pdf`
+单向/双向注意力结论见 `docs/unidirectional_bidirectional_conclusion.md`。
