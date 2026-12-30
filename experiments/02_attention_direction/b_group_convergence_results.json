@@ -1,0 +1,87 @@
+{
+  "config": {
+    "seed": 0,
+    "eval_every": 25,
+    "patience": 4,
+    "min_delta": 0.0001,
+    "max_epochs": {
+      "b1_gsasrec": 300,
+      "b2_bert4rec_15pct": 500,
+      "b3_bert4rec_single": 1000,
+      "b4_bert4rec_shuffle": 1000,
+      "b5_sasrec_softmax": 500
+    }
+  },
+  "results": {
+    "b1_gsasrec": {
+      "ndcg": 0.16146138588008804,
+      "recall": 0.2814569536423841,
+      "mrr": 0.12482293966151584,
+      "val_ndcg": 0.16823105868612734,
+      "best_epoch": 275,
+      "stopped_epoch": 300,
+      "max_epochs": 300,
+      "stopped_by_early_stop": false,
+      "epochs": 275,
+      "seed": 0,
+      "source": "convergence run",
+      "time_min": 44.62642787297567
+    },
+    "b2_bert4rec_15pct": {
+      "ndcg": 0.11850258281285013,
+      "recall": 0.22350993377483444,
+      "mrr": 0.08686186008619784,
+      "val_ndcg": 0.13477361671618437,
+      "best_epoch": 125,
+      "stopped_epoch": 225,
+      "max_epochs": 500,
+      "stopped_by_early_stop": true,
+      "epochs": 125,
+      "seed": 0,
+      "source": "convergence run",
+      "time_min": 12.001797235012054
+    },
+    "b3_bert4rec_single": {
+      "ndcg": 0.06329807670113312,
+      "recall": 0.125,
+      "mrr": 0.04474403447913382,
+      "val_ndcg": 0.0841191553422243,
+      "best_epoch": 125,
+      "stopped_epoch": 225,
+      "max_epochs": 1000,
+      "stopped_by_early_stop": true,
+      "epochs": 125,
+      "seed": 0,
+      "source": "convergence run",
+      "time_min": 5.384660728772482
+    },
+    "b4_bert4rec_shuffle": {
+      "ndcg": 0.07912367364348175,
+      "recall": 0.1544701986754967,
+      "mrr": 0.05643041101650373,
+      "val_ndcg": 0.09901370529720077,
+      "best_epoch": 325,
+      "stopped_epoch": 425,
+      "max_epochs": 1000,
+      "stopped_by_early_stop": true,
+      "epochs": 325,
+      "seed": 0,
+      "source": "convergence run",
+      "time_min": 10.986602115631104
+    },
+    "b5_sasrec_softmax": {
+      "ndcg": 0.16525792337114,
+      "recall": 0.28294701986754967,
+      "mrr": 0.1292608798486282,
+      "val_ndcg": 0.18010638597861964,
+      "best_epoch": 300,
+      "stopped_epoch": 400,
+      "max_epochs": 500,
+      "stopped_by_early_stop": true,
+      "epochs": 300,
+      "seed": 0,
+      "source": "convergence run",
+      "time_min": 14.162566085656485
+    }
+  }
+}

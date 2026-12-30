@@ -1,0 +1,97 @@
+{
+  "config": {
+    "max_len": 200,
+    "d_model": 128,
+    "n_heads": 2,
+    "n_blocks": 3,
+    "dropout": 0.2,
+    "intermediate_size": 128,
+    "max_position_embeddings": 400,
+    "mask_ratio": 0.2,
+    "max_predictions_per_seq": 20,
+    "batch_size": 64,
+    "max_batches_per_epoch": 64,
+    "lr": 0.001,
+    "epochs": 200,
+    "seed": 0
+  },
+  "results": {
+    "k_0": {
+      "ndcg": 0.168868935224221,
+      "recall": 0.29834437086092713,
+      "mrr": 0.1292531929990539,
+      "K": 0,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": 0,
+      "time_min": 14.188085313638052,
+      "max_batches_per_epoch": 64
+    },
+    "k_1": {
+      "ndcg": 0.165961561595625,
+      "recall": 0.3,
+      "mrr": 0.12504888047934407,
+      "K": 1,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": 1,
+      "time_min": 15.90083606640498,
+      "max_batches_per_epoch": 64
+    },
+    "k_2": {
+      "ndcg": 0.16045240659506652,
+      "recall": 0.295364238410596,
+      "mrr": 0.11942552296856933,
+      "K": 2,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": 2,
+      "time_min": 15.850682012240092,
+      "max_batches_per_epoch": 64
+    },
+    "k_3": {
+      "ndcg": 0.1661120821754363,
+      "recall": 0.302317880794702,
+      "mrr": 0.12451191790181855,
+      "K": 3,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": 3,
+      "time_min": 15.658227189381916,
+      "max_batches_per_epoch": 64
+    },
+    "k_5": {
+      "ndcg": 0.16527987372286115,
+      "recall": 0.29751655629139073,
+      "mrr": 0.12507187532849784,
+      "K": 5,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": 5,
+      "time_min": 11.11891036828359,
+      "max_batches_per_epoch": 64
+    },
+    "k_8": {
+      "ndcg": 0.1640802461998606,
+      "recall": 0.29321192052980133,
+      "mrr": 0.12463799537475034,
+      "K": 8,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": 8,
+      "time_min": 9.485534290472666,
+      "max_batches_per_epoch": 64
+    },
+    "k_inf": {
+      "ndcg": 0.16392867069000114,
+      "recall": 0.298841059602649,
+      "mrr": 0.12295825449385053,
+      "K": null,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": null,
+      "time_min": 9.471663693586985,
+      "max_batches_per_epoch": 64
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Python 3.10+; tested on Python 3.13 with PyTorch 2.7
+torch>=2.0
+numpy>=1.22
+pandas>=1.4
+matplotlib>=3.6
+scikit-learn>=1.1
+scipy>=1.7
+tqdm>=4.66
+PyYAML>=6.0
+jupyter>=1.0

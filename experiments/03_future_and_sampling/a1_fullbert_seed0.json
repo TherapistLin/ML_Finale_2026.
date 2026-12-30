@@ -1,0 +1,89 @@
+{
+  "seed": 0,
+  "epochs": 200,
+  "config": {
+    "max_len": 200,
+    "d_model": 128,
+    "n_heads": 2,
+    "n_blocks": 3,
+    "dropout": 0.2,
+    "intermediate_size": 128,
+    "max_position_embeddings": 400,
+    "batch_size": 64,
+    "max_batches_per_epoch": 64,
+    "lr": 0.001,
+    "epochs": 200
+  },
+  "results": {
+    "a1_window_0": {
+      "ndcg": 0.08646949303911511,
+      "recall": 0.1630794701986755,
+      "mrr": 0.06338175391569431,
+      "M": 0,
+      "epochs": 200,
+      "seed": 0,
+      "time_min": 12.216791582107543,
+      "max_batches_per_epoch": 64
+    },
+    "a1_window_1": {
+      "ndcg": 0.09981761593134081,
+      "recall": 0.19586092715231787,
+      "mrr": 0.07089266004415011,
+      "M": 1,
+      "epochs": 200,
+      "seed": 0,
+      "time_min": 12.230276497205098,
+      "max_batches_per_epoch": 64
+    },
+    "a1_window_2": {
+      "ndcg": 0.08715028290637576,
+      "recall": 0.17086092715231788,
+      "mrr": 0.06209686744454956,
+      "M": 2,
+      "epochs": 200,
+      "seed": 0,
+      "time_min": 12.246078447500865,
+      "max_batches_per_epoch": 64
+    },
+    "a1_window_3": {
+      "ndcg": 0.08171824208857478,
+      "recall": 0.16456953642384106,
+      "mrr": 0.05674136707663197,
+      "M": 3,
+      "epochs": 200,
+      "seed": 0,
+      "time_min": 12.10369115670522,
+      "max_batches_per_epoch": 64
+    },
+    "a1_window_5": {
+      "ndcg": 0.09244043005151112,
+      "recall": 0.18543046357615894,
+      "mrr": 0.06449194523283927,
+      "M": 5,
+      "epochs": 200,
+      "seed": 0,
+      "time_min": 12.10949600537618,
+      "max_batches_per_epoch": 64
+    },
+    "a1_window_8": {
+      "ndcg": 0.09747500455399438,
+      "recall": 0.1913907284768212,
+      "mrr": 0.06923834489645748,
+      "M": 8,
+      "epochs": 200,
+      "seed": 0,
+      "time_min": 12.197441736857096,
+      "max_batches_per_epoch": 64
+    },
+    "bert_single_bi": {
+      "ndcg": 0.09686219283778266,
+      "recall": 0.19072847682119207,
+      "mrr": 0.06854600283822138,
+      "M": null,
+      "epochs": 200,
+      "seed": 0,
+      "time_min": 12.06541135708491,
+      "max_batches_per_epoch": 64
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "config": {
+    "framework": "ReChorus",
+    "dataset": "ML1M",
+    "model": "gSASRec",
+    "emb_size": 64,
+    "num_layers": 1,
+    "num_heads": 1,
+    "history_max": 50,
+    "dropout": 0.2,
+    "batch_size": 512,
+    "lr": 0.001,
+    "epoch": 10,
+    "early_stop": 5,
+    "test_all": 1,
+    "metrics": ["NDCG@10", "HR@10"]
+  },
+  "k_ablation": {
+    "desc": "gbce_t=0.75 固定, 变化 num_neg",
+    "results": {"1": 0.1231, "4": 0.1473, "16": 0.1650, "64": 0.1708, "128": 0.1736, "256": 0.1791},
+    "status": "complete"
+  },
+  "t_ablation": {
+    "desc": "num_neg=256 固定, 变化 gbce_t",
+    "results": {"0.0": 0.1768, "0.25": 0.1764, "0.5": 0.1781, "0.75": 0.1791, "1.0": 0.1727},
+    "status": "complete"
+  }
+}

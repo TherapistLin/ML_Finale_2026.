@@ -1,0 +1,57 @@
+{
+  "config": {
+    "max_len": 200,
+    "d_model": 128,
+    "n_heads": 2,
+    "n_blocks": 3,
+    "dropout": 0.2,
+    "intermediate_size": 128,
+    "max_position_embeddings": 400,
+    "batch_size": 64,
+    "lr": 0.001,
+    "epochs": 200
+  },
+  "full_batch": true,
+  "results": {
+    "seed0_M1": {
+      "ndcg": 0.11134811863856255,
+      "recall": 0.21307947019867549,
+      "mrr": 0.08063768001681909,
+      "M": 1,
+      "epochs": 200,
+      "seed": 0,
+      "full_batch": true,
+      "time_min": 13.37585889895757
+    },
+    "seed0_Minf": {
+      "ndcg": 0.1127782549436759,
+      "recall": 0.2144039735099338,
+      "mrr": 0.08208681541049091,
+      "M": null,
+      "epochs": 200,
+      "seed": 0,
+      "full_batch": true,
+      "time_min": 13.27753950357437
+    },
+    "seed1_M1": {
+      "ndcg": 0.10839988916271445,
+      "recall": 0.2029801324503311,
+      "mrr": 0.07985605224429727,
+      "M": 1,
+      "epochs": 200,
+      "seed": 1,
+      "full_batch": true,
+      "time_min": 13.469666731357574
+    },
+    "seed1_Minf": {
+      "ndcg": 0.10876310424827915,
+      "recall": 0.21043046357615894,
+      "mrr": 0.07812815357931252,
+      "M": null,
+      "epochs": 200,
+      "seed": 1,
+      "full_batch": true,
+      "time_min": 13.276852377255757
+    }
+  }
+}

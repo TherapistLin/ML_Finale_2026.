@@ -1,0 +1,95 @@
+{
+  "config": {
+    "epochs": 200,
+    "seed": 0,
+    "mask": "15pct",
+    "model_cfg": {
+      "d_model": 128,
+      "n_heads": 1,
+      "n_blocks": 2,
+      "dropout": 0.5,
+      "max_len": 200,
+      "batch_size": 64,
+      "lr": 0.001,
+      "eval_batch_size": 256
+    }
+  },
+  "results": {
+    "k_0": {
+      "ndcg": 0.12536964259375005,
+      "recall": 0.23609271523178807,
+      "mrr": 0.09179563492063492,
+      "K": 0,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": 0,
+      "source": "new run",
+      "time_min": 11.445556875069936
+    },
+    "k_1": {
+      "ndcg": 0.13316175582977788,
+      "recall": 0.24470198675496688,
+      "mrr": 0.09929898559865447,
+      "K": 1,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": 1,
+      "source": "new run",
+      "time_min": 11.181207052866618
+    },
+    "k_2": {
+      "ndcg": 0.13194358658123445,
+      "recall": 0.24403973509933774,
+      "mrr": 0.09791088510459371,
+      "K": 2,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": 2,
+      "source": "new run",
+      "time_min": 15.919525663057962
+    },
+    "k_3": {
+      "ndcg": 0.13280305818167873,
+      "recall": 0.24652317880794702,
+      "mrr": 0.09838707558078418,
+      "K": 3,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": 3,
+      "source": "new run",
+      "time_min": 16.63885782957077
+    },
+    "k_5": {
+      "ndcg": 0.13088907100437028,
+      "recall": 0.24701986754966887,
+      "mrr": 0.09578773783243981,
+      "K": 5,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": 5,
+      "source": "new run",
+      "time_min": 15.197336328029632
+    },
+    "k_8": {
+      "ndcg": 0.12612244314836535,
+      "recall": 0.23857615894039735,
+      "mrr": 0.09208766950488805,
+      "K": 8,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": 8,
+      "source": "new run",
+      "time_min": 11.26535905599594
+    },
+    "k_inf": {
+      "ndcg": 0.12653160282364662,
+      "recall": 0.23576158940397351,
+      "mrr": 0.093458688111006,
+      "K": null,
+      "epochs": 200,
+      "seed": 0,
+      "lookahead": null,
+      "source": "reused from B2 (full bidirectional, 200 epoch)"
+    }
+  }
+}

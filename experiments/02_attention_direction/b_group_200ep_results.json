@@ -1,0 +1,70 @@
+{
+  "config": {
+    "epochs": 200,
+    "seed": 0,
+    "k": 256,
+    "t": 0.75,
+    "model_cfg": {
+      "d_model": 128,
+      "n_heads": 1,
+      "n_blocks": 2,
+      "dropout": 0.5,
+      "max_len": 200,
+      "batch_size": 64,
+      "lr": 0.001,
+      "eval_batch_size": 256
+    }
+  },
+  "results": {
+    "b1_gsasrec": {
+      "ndcg": 0.15636825545100652,
+      "recall": 0.273841059602649,
+      "mrr": 0.1204836145274887,
+      "epochs": 200,
+      "seed": 0,
+      "k": 256,
+      "t": 0.75,
+      "source": "new run",
+      "time_min": 24.47813901503881
+    },
+    "b2_bert4rec_15pct": {
+      "ndcg": 0.12653160282364662,
+      "recall": 0.23576158940397351,
+      "mrr": 0.093458688111006,
+      "epochs": 200,
+      "seed": 0,
+      "source": "new run",
+      "time_min": 11.86402667760849
+    },
+    "b3_bert4rec_single": {
+      "ndcg": 0.07201293850333211,
+      "recall": 0.14370860927152318,
+      "mrr": 0.0504787527593819,
+      "epochs": 200,
+      "seed": 0,
+      "source": "reused from A-group baseline (seed=0, 200 epoch)",
+      "model": "experiments\\03_future_and_sampling\\night_models\\bert_single_bi.pt"
+    },
+    "b4_bert4rec_shuffle": {
+      "ndcg": 0.07148628507010608,
+      "recall": 0.1403973509933775,
+      "mrr": 0.050774992116051715,
+      "epochs": 200,
+      "seed": 0,
+      "source": "new run",
+      "time_min": 4.9629858096440636
+    },
+    "b5_sasrec_softmax": {
+      "ndcg": 0.16012386748503488,
+      "recall": 0.2811258278145695,
+      "mrr": 0.12325107747293178,
+      "epochs": 200,
+      "seed": 0,
+      "loss": "full_softmax",
+      "train": "next_item",
+      "test": "next_item",
+      "source": "new run",
+      "time_min": 9.269700555006663
+    }
+  }
+}

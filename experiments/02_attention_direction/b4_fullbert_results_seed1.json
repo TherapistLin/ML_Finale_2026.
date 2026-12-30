@@ -1,0 +1,23 @@
+{
+  "config": {
+    "max_len": 200,
+    "d_model": 128,
+    "n_heads": 2,
+    "n_blocks": 3,
+    "dropout": 0.2,
+    "intermediate_size": 128,
+    "max_position_embeddings": 400,
+    "batch_size": 64,
+    "max_batches_per_epoch": 64,
+    "lr": 0.001,
+    "epochs": 200,
+    "seed": 1
+  },
+  "ndcg": 0.09011524745967901,
+  "recall": 0.17947019867549668,
+  "mrr": 0.06334805003679175,
+  "epochs": 200,
+  "seed": 1,
+  "time_min": 6.35993820031484,
+  "max_batches_per_epoch": 64
+}
